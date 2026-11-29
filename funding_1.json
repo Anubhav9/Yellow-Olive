@@ -1,0 +1,67 @@
+{
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Anubhav Sanyal",
+    "email": "princebest3@rediffmail.com",
+    "phone": "",
+    "description": "I am a Senior Software Engineer based in Bengaluru, India, working in Developer Experience and Platform Engineering. I am the creator and maintainer of Project Yellow Olive. I am passionate about open-source software, technical education, and building tools that simplify people's lives. I have presented my open-source work at several Python conferences across Asia.",
+    "webpageUrl": {
+      "url": "https://github.com/Anubhav9"
+    }
+  },
+  "projects": [
+    {
+      "guid": "yellow-olive",
+      "name": "Project Yellow Olive",
+      "description": "Project Yellow Olive is a free and open-source educational initiative that makes complex technologies accessible through gamification, nostalgia, and experiential learning.\n\nInspired by classic Pokemon games, Yellow Olive transforms Kubernetes education into a retro, mission-driven adventure where learners explore virtual towns, interact with characters, and complete missions using real Kubernetes clusters.\n\nBuilt using Python, Textual, and Rich, the project validates learning objectives against actual infrastructure states rather than simulated exercises.\n\nThe project is expanding into Yellow Olive Academy, a pixel-art educational environment designed to introduce complex technical concepts through interactive visual lessons.\n\nThe long-term vision is to remove financial and technical barriers to learning cloud-native technologies, particularly for students and early-career developers.\n\nThe project has received over 100 GitHub stars and has been presented at PyCon Japan and PyCon Taiwan. Yellow Olive will remain free and open-source.",
+      "webpageUrl": {
+        "url": "https://anubhav9.github.io/Yellow-Olive"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Anubhav9/Yellow-Olive"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "education",
+        "gamification",
+        "kubernetes",
+        "python",
+        "devops",
+        "cloud-native",
+        "developer-tools",
+        "tui",
+        "gamified-learning",
+        "open-source"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "address": "",
+        "description": "Funding can be received via direct bank transfer to an Indian bank account. Banking details will be shared privately with the funding organisation upon approval."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "yellow-olive-development-2027",
+        "status": "active",
+        "name": "Yellow Olive - Education and Community Development",
+        "description": "Seeking INR 150,000 for six months of FOSS development. Budget: cloud infrastructure (45k), educational content (25k), game assets (15k), conference travel (50k), and community workshops (15k). I currently pay conference expenses not covered by organisers out of my own pocket. Funding will support educational accessibility, project adoption, and contributor growth. Conference grants will be accounted for to avoid duplicate funding. All developments will remain FOSS.",
+        "amount": 150000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank-transfer"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
